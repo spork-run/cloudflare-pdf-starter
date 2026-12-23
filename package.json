@@ -1,0 +1,19 @@
+{
+  "name": "spork-cloudflare-pdf-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@spork-run/sdk": "^0.4.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260822.0",
+    "typescript": "^5.8.0",
+    "wrangler": "^4.125.0"
+  }
+}
