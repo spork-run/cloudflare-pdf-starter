@@ -85,7 +85,7 @@ export default {
               })
             : await spork.screenshotBinary({
                 url: String(body.url ?? 'https://example.com'),
-                viewport_preset: (body.viewport_preset as 'desktop' | 'mobile' | 'og') ?? 'desktop',
+                viewport_preset: (body.viewport_preset as 'desktop' | 'mobile' | 'tablet') ?? 'desktop',
                 block_banners: true,
                 store: false,
               });
